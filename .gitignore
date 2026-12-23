@@ -1,0 +1,35 @@
+# Dependencies and build artifacts
+node_modules/
+dist/
+build/
+.cache/
+.vite/
+coverage/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.secrets/
+secrets/
+credentials.json
+service-account*.json
+
+# Local owner-only content and editor data
+.local/
+.private/
+private/
+drafts/
+studio-data/
+uploads-private/
+
+# Editors and operating system
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
